@@ -5,4 +5,4 @@ Armoring gives you _(0.5 x level of all armor pieces) armor points_ by default. 
 Armoring has a maximum enchantment level of 5. It also is mutually exclusive with Steeliness. There are no other items than the armor it can be applied to. Its enchantment weight is 10/Common.
 ### History
 Armoring was added in the 1.0.0 Update. Because of this it can be used with every version of this mod.
-There were no changes since then
+There were no changes since then.
