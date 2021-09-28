@@ -1,5 +1,5 @@
 # More Enchantments
-This mod adds a lot of new and interesting enchantments into the game.
+This mod adds a lot of new and interesting enchantments to the game.
 ## List of Enchantments
 * [Armoring](https://github.com/NinjaBunny1/More-Enchantments/wiki/Armoring)
 * Steeliness
